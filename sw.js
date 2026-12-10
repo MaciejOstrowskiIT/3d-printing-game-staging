@@ -1,31 +1,35 @@
-const revision = '37e81ddd1f449919e1b749c80c66de64caf304ef0fbdecf05599558f738779ef';
-const files = ["index.html","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png"];
+const revision = '171c82a5400087bf62c636fbe0daaf9bbe45aef36fd1e1263eb75bc20f1f875b';
+const files = ["assets/PlayerDialogs-ie1a-PUR.js","assets/barlow-condensed-latin-600-normal-DepVgxBB.woff2","assets/barlow-condensed-latin-700-normal-v1xN8_Wq.woff2","assets/barlow-condensed-latin-ext-600-normal-18ESti3H.woff2","assets/barlow-condensed-latin-ext-700-normal-CwuXbfVR.woff2","assets/barlow-latin-400-normal-qiz4-Cze.woff2","assets/barlow-latin-500-normal-BPAOfeC8.woff2","assets/barlow-latin-600-normal-DILqtrty.woff2","assets/barlow-latin-ext-400-normal-HxX4XjxC.woff2","assets/barlow-latin-ext-500-normal-DOaysfXq.woff2","assets/barlow-latin-ext-600-normal-B8NK_A3D.woff2","assets/en-BcX4NiqA.js","assets/index-BagFm_1Y.css","assets/index-BxgUTpQf.js","assets/pl-C9Nv1vnw.js","index.html","manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png"];
 // The build prepends the emitted asset list and its content hash.
-const scope = new URL(self.registration.scope);
+const worker = /** @type {ServiceWorkerGlobalScope & typeof globalThis} */ (self);
+const scope = new URL(worker.registration.scope);
 const cachePrefix = `printworks:${scope.pathname}:`;
 const cacheName = cachePrefix + revision;
 const shell = new URL('index.html', scope).href;
 const assets = new Set(files.map(file => new URL(file, scope).href));
 
-self.addEventListener('install', event => {
+worker.addEventListener('install', event => {
   event.waitUntil(caches.open(cacheName).then(cache =>
-    cache.addAll([...assets].map(url => new Request(url, { cache: 'reload' }))),
+    cache.addAll(files.map(file => new Request(new URL(file, scope), {
+      // Hashed assets can safely reuse the HTTP cache. The entry and PWA metadata have stable URLs.
+      cache: file.startsWith('assets/') ? 'force-cache' : 'reload',
+    }))),
   ));
 });
 
-self.addEventListener('activate', event => {
+worker.addEventListener('activate', event => {
   event.waitUntil((async () => {
     const names = await caches.keys();
     await Promise.all(names.filter(name => name.startsWith(cachePrefix) && name !== cacheName).map(name => caches.delete(name)));
-    await self.clients.claim();
+    await worker.clients.claim();
   })());
 });
 
-self.addEventListener('message', event => {
-  if (event.data === 'activate-update') event.waitUntil(self.skipWaiting());
+worker.addEventListener('message', event => {
+  if (event.data === 'activate-update') event.waitUntil(worker.skipWaiting());
 });
 
-self.addEventListener('fetch', event => {
+worker.addEventListener('fetch', event => {
   const { request } = event;
   if (request.method !== 'GET') return;
   const url = new URL(request.url);

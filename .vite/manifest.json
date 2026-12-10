@@ -1,0 +1,95 @@
+{
+  "index.html": {
+    "file": "assets/index-BxgUTpQf.js",
+    "name": "index",
+    "src": "index.html",
+    "isEntry": true,
+    "dynamicImports": [
+      "src/content/i18n/pl.ts",
+      "src/content/i18n/en.ts",
+      "src/ui/components/PlayerDialogs.tsx"
+    ],
+    "css": [
+      "assets/index-BagFm_1Y.css"
+    ],
+    "assets": [
+      "assets/barlow-latin-ext-400-normal-HxX4XjxC.woff2",
+      "assets/barlow-latin-400-normal-qiz4-Cze.woff2",
+      "assets/barlow-latin-ext-500-normal-DOaysfXq.woff2",
+      "assets/barlow-latin-500-normal-BPAOfeC8.woff2",
+      "assets/barlow-latin-ext-600-normal-B8NK_A3D.woff2",
+      "assets/barlow-latin-600-normal-DILqtrty.woff2",
+      "assets/barlow-condensed-latin-ext-600-normal-18ESti3H.woff2",
+      "assets/barlow-condensed-latin-600-normal-DepVgxBB.woff2",
+      "assets/barlow-condensed-latin-ext-700-normal-CwuXbfVR.woff2",
+      "assets/barlow-condensed-latin-700-normal-v1xN8_Wq.woff2"
+    ]
+  },
+  "node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-600-normal.woff2": {
+    "file": "assets/barlow-condensed-latin-600-normal-DepVgxBB.woff2",
+    "src": "node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-600-normal.woff2"
+  },
+  "node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-700-normal.woff2": {
+    "file": "assets/barlow-condensed-latin-700-normal-v1xN8_Wq.woff2",
+    "src": "node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-700-normal.woff2"
+  },
+  "node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-ext-600-normal.woff2": {
+    "file": "assets/barlow-condensed-latin-ext-600-normal-18ESti3H.woff2",
+    "src": "node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-ext-600-normal.woff2"
+  },
+  "node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-ext-700-normal.woff2": {
+    "file": "assets/barlow-condensed-latin-ext-700-normal-CwuXbfVR.woff2",
+    "src": "node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-ext-700-normal.woff2"
+  },
+  "node_modules/@fontsource/barlow/files/barlow-latin-400-normal.woff2": {
+    "file": "assets/barlow-latin-400-normal-qiz4-Cze.woff2",
+    "src": "node_modules/@fontsource/barlow/files/barlow-latin-400-normal.woff2"
+  },
+  "node_modules/@fontsource/barlow/files/barlow-latin-500-normal.woff2": {
+    "file": "assets/barlow-latin-500-normal-BPAOfeC8.woff2",
+    "src": "node_modules/@fontsource/barlow/files/barlow-latin-500-normal.woff2"
+  },
+  "node_modules/@fontsource/barlow/files/barlow-latin-600-normal.woff2": {
+    "file": "assets/barlow-latin-600-normal-DILqtrty.woff2",
+    "src": "node_modules/@fontsource/barlow/files/barlow-latin-600-normal.woff2"
+  },
+  "node_modules/@fontsource/barlow/files/barlow-latin-ext-400-normal.woff2": {
+    "file": "assets/barlow-latin-ext-400-normal-HxX4XjxC.woff2",
+    "src": "node_modules/@fontsource/barlow/files/barlow-latin-ext-400-normal.woff2"
+  },
+  "node_modules/@fontsource/barlow/files/barlow-latin-ext-500-normal.woff2": {
+    "file": "assets/barlow-latin-ext-500-normal-DOaysfXq.woff2",
+    "src": "node_modules/@fontsource/barlow/files/barlow-latin-ext-500-normal.woff2"
+  },
+  "node_modules/@fontsource/barlow/files/barlow-latin-ext-600-normal.woff2": {
+    "file": "assets/barlow-latin-ext-600-normal-B8NK_A3D.woff2",
+    "src": "node_modules/@fontsource/barlow/files/barlow-latin-ext-600-normal.woff2"
+  },
+  "src/content/i18n/en.ts": {
+    "file": "assets/en-BcX4NiqA.js",
+    "name": "en",
+    "src": "src/content/i18n/en.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ]
+  },
+  "src/content/i18n/pl.ts": {
+    "file": "assets/pl-C9Nv1vnw.js",
+    "name": "pl",
+    "src": "src/content/i18n/pl.ts",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ]
+  },
+  "src/ui/components/PlayerDialogs.tsx": {
+    "file": "assets/PlayerDialogs-ie1a-PUR.js",
+    "name": "PlayerDialogs",
+    "src": "src/ui/components/PlayerDialogs.tsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ]
+  }
+}
