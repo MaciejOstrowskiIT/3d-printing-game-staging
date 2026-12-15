@@ -1,6 +1,6 @@
 {
   "index.html": {
-    "file": "assets/index-DA1bkPPW.js",
+    "file": "assets/index-dsLYkz1y.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -11,7 +11,7 @@
       "src/ui/components/PlayerDialogs.tsx"
     ],
     "css": [
-      "assets/index-BWjLYS2_.css"
+      "assets/index-BCft3dmB.css"
     ],
     "assets": [
       "assets/barlow-latin-ext-400-normal-HxX4XjxC.woff2",
@@ -67,7 +67,7 @@
     "src": "node_modules/@fontsource/barlow/files/barlow-latin-ext-600-normal.woff2"
   },
   "src/content/i18n/en.ts": {
-    "file": "assets/en-ybaxoLf0.js",
+    "file": "assets/en-BHvMybd6.js",
     "name": "en",
     "src": "src/content/i18n/en.ts",
     "isDynamicEntry": true,
@@ -76,7 +76,7 @@
     ]
   },
   "src/content/i18n/pl.ts": {
-    "file": "assets/pl-D2msZto4.js",
+    "file": "assets/pl-oK_N27Rw.js",
     "name": "pl",
     "src": "src/content/i18n/pl.ts",
     "isDynamicEntry": true,
@@ -85,7 +85,7 @@
     ]
   },
   "src/ui/components/PlayerDialogs.tsx": {
-    "file": "assets/PlayerDialogs-DwUmux1F.js",
+    "file": "assets/PlayerDialogs-B8IwbLqr.js",
     "name": "PlayerDialogs",
     "src": "src/ui/components/PlayerDialogs.tsx",
     "isDynamicEntry": true,
